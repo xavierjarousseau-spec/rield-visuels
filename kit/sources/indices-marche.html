@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.def{margin-top:32px;font-size:32px;line-height:1.4;color:var(--on-dark-soft);max-width:880px}
+.def b{color:#fff;font-weight:600}
+.rows{display:flex;flex-direction:column;gap:16px;margin-top:40px}
+.row{display:grid;grid-template-columns:150px 1fr 170px;align-items:center;gap:28px;padding:18px 36px;border-radius:24px;background:var(--dark-mid);border:3px solid transparent}
+.row .t{font-family:var(--font-title);font-weight:700;font-size:44px;color:#fff;letter-spacing:.02em}
+.row .k{font-size:28px;line-height:1.35;color:var(--on-dark-soft)}
+.row .k b{display:block;font-size:32px;font-weight:600;color:#fff}
+.row .v{font-family:var(--font-title);font-weight:700;font-size:72px;letter-spacing:-.02em;text-align:right;color:#fff}
+.row.key{border-color:var(--lime)}
+.row.key .v{color:var(--lime)}
+.note{margin-top:30px;font-size:32px;line-height:1.45;color:var(--on-dark-soft);max-width:900px}
+.note b{color:#fff;font-weight:600}
+</style></head><body>
+<section class="slide dark">
+  <div class="label"><span class="rule"></span>Pédagogie RM</div>
+  <h1 style="margin-top:56px;font-size:84px">Face au marché,<br>lisez vos <em>trois indices.</em></h1>
+  <p class="def">Votre chiffre divisé par celui de vos concurrents, multiplié par 100. <b>À 100, vous prenez votre juste part.</b></p>
+  <div class="rows">
+    <div class="row"><div class="t">MPI</div><div class="k"><b>Occupation</b>72 % contre 80 %</div><div class="v">90</div></div>
+    <div class="row"><div class="t">ARI</div><div class="k"><b>Prix moyen</b>118 € contre 105 €</div><div class="v">112</div></div>
+    <div class="row key"><div class="t">RGI</div><div class="k"><b>RevPAR</b>85 € contre 84 €</div><div class="v">101</div></div>
+  </div>
+  <p class="note"><b>Un RGI à 101 cache un écart :</b><br>plus cher que le marché, moins rempli.</p>
+  <div class="src" style="position:absolute;left:88px;bottom:160px">Exemple fictif : hôtel indépendant face à 5 hôtels comparables, sur un mois.</div>
+  <div class="footer"><div><img class="logo logo-dark" src="logo/rield-logo-inverse.png" alt="Rield"><img class="logo logo-light" src="logo/rield-logo-couleur.png" alt="Rield"></div><div class="site">rield-rm.com</div></div>
+</section>
+</body></html>
