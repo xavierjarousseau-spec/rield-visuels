@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.hero{display:flex;align-items:center;gap:28px;margin-top:44px}
+.hero .big{font-size:140px}
+.hero svg{width:84px;height:84px;color:var(--on-dark-muted);flex:none}
+.hero .cap{margin:0 0 0 20px;font-size:28px;max-width:360px}
+.rows{display:flex;flex-direction:column;gap:16px;margin-top:48px}
+.r{display:grid;grid-template-columns:1fr 230px;align-items:center;gap:20px;padding:22px 36px;border-radius:24px;background:var(--dark-mid)}
+.r .k{font-size:26px;line-height:1.35;color:var(--on-dark-soft)}
+.r .k b{display:block;font-size:31px;font-weight:600;color:#fff}
+.r .v{font-family:var(--font-title);font-weight:700;font-size:56px;letter-spacing:-.02em;text-align:right;white-space:nowrap;color:#fff}
+.r.best{outline:3px solid var(--lime)}
+.r.best .v{color:var(--lime)}
+</style></head><body>
+<section class="slide dark">
+  <div class="label"><span class="rule"></span>Actu secteur<span class="muted">Nantes, 2027</span></div>
+  <h1 style="margin-top:44px;font-size:92px">90 nuits par an :<br>chaque nuit <em>compte.</em></h1>
+  <div class="hero">
+    <div class="big">120</div>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+    <div class="big">90</div>
+    <div class="cap">jours par an pour une résidence principale louée en meublé de tourisme, au 1er janvier 2027.</div>
+  </div>
+  <div class="rows">
+    <div class="r"><div class="k"><b>Avant : 120 nuits</b>prix moyen 95 €</div><div class="v">11 400 €</div></div>
+    <div class="r"><div class="k"><b>90 nuits, 30 nuits coupées</b>mêmes dates, même prix moyen</div><div class="v">8 550 €</div></div>
+    <div class="r best"><div class="k"><b>90 nuits choisies</b>dates fortes, prix moyen 112 €</div><div class="v">10 080 €</div></div>
+  </div>
+  <div class="src" style="position:absolute;left:88px;bottom:150px;right:88px;line-height:1.4">Source : vote du conseil municipal de Nantes, 4 décembre 2026 (Ouest-France).<br>Exemple fictif : un logement en résidence principale.</div>
+  <div class="footer"><div><img class="logo logo-dark" src="logo/rield-logo-inverse.png" alt="Rield"><img class="logo logo-light" src="logo/rield-logo-couleur.png" alt="Rield"></div><div class="site">rield-rm.com</div></div>
+</section>
+</body></html>
