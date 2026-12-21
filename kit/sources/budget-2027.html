@@ -1,0 +1,90 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.formula{margin-top:56px;border-radius:32px;background:var(--surface);padding:40px 48px;font-family:var(--font-title);font-weight:700;font-size:46px;line-height:1.3;color:var(--fg-1);letter-spacing:-.01em}
+.levers{display:flex;flex-direction:column;gap:30px;margin-top:52px}
+.lv{display:grid;grid-template-columns:300px 1fr;gap:28px;align-items:start}
+.lv .k{font-family:var(--font-title);font-weight:700;font-size:36px;color:var(--fg-1);line-height:1.2}
+.lv p{font-size:30px;line-height:1.4;color:var(--fg-2)}
+.tbl{margin-top:36px;border-radius:32px;background:var(--dark-mid);padding:16px 40px}
+.tr{display:grid;grid-template-columns:1fr 210px 210px;align-items:center;padding:13px 0;border-bottom:2px solid rgba(255,255,255,.1);font-size:29px;color:var(--on-dark-soft)}
+.tr:last-child{border-bottom:none}
+.tr .v{font-family:var(--font-title);font-weight:700;font-size:40px;text-align:right;color:#fff;white-space:nowrap}
+.tr.h{font-size:23px;letter-spacing:.15em;text-transform:uppercase;font-weight:600;color:var(--on-dark-muted)}
+.tr.h div:not(:first-child){text-align:right}
+.tr .v.up{color:var(--lime)}
+.note{margin-top:30px;font-size:31px;line-height:1.45;color:var(--on-dark-soft)}
+.note b{color:#fff;font-weight:600}
+.calc{margin-top:48px;font-size:33px;line-height:1.45;color:var(--fg-2)}
+.calc b{color:var(--fg-1);font-weight:600}
+.eqs{margin-top:40px;display:flex;flex-direction:column;gap:20px}
+.eq{border-radius:28px;background:var(--surface);padding:26px 40px;display:flex;justify-content:space-between;align-items:baseline;font-size:29px;color:var(--fg-2)}
+.eq b{font-family:var(--font-title);font-weight:700;font-size:46px;color:var(--fg-1);white-space:nowrap}
+.res{display:flex;align-items:baseline;gap:28px;margin-top:44px}
+.res .big{font-size:130px}
+.res p{font-size:32px;line-height:1.35;color:var(--fg-2)}
+.list{display:flex;flex-direction:column;gap:44px;margin-top:64px}
+.it{display:grid;grid-template-columns:90px 1fr;gap:20px;align-items:start}
+.it .num{font-size:56px;line-height:1}
+.it p{font-size:33px;line-height:1.4;color:var(--on-dark-soft)}
+.it p b{color:#fff;font-weight:600;display:block}
+</style></head><body>
+<section class="slide dark">
+  <div class="label"><span class="rule"></span>Pédagogie RM</div>
+  <div style="margin-top:auto;margin-bottom:auto">
+    <h1>Budget 2027 :<br>partir des <em>nuits,</em><br>pas du +5 %.</h1>
+    <p class="lead" style="margin-top:56px;max-width:860px">Un objectif annuel ne se pilote pas. Douze objectifs mensuels, si.</p>
+  </div>
+  <div class="footer"><div><img class="logo logo-dark" src="logo/rield-logo-inverse.png" alt="Rield"><img class="logo logo-light" src="logo/rield-logo-couleur.png" alt="Rield"></div><div class="swipe">Faites défiler<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div></div>
+</section>
+<section class="slide light">
+  <div class="label"><span class="muted">La formule</span></div>
+  <h2 style="margin-top:40px">Trois leviers,<br>trois <em>questions.</em></h2>
+  <div class="formula">Revenu hébergement =<br>nuits disponibles<br>× occupation × prix moyen</div>
+  <div class="levers">
+    <div class="lv"><div class="k">Nuits disponibles</div><p>Fermetures, travaux, blocages : combien de nuits pourrai-je vendre ?</p></div>
+    <div class="lv"><div class="k">Occupation</div><p>Événements, segments, canaux : où reste-t-il de la demande à capter ?</p></div>
+    <div class="lv"><div class="k">Prix moyen</div><p>Stratégie tarifaire : où le client accepte-t-il de payer plus ?</p></div>
+  </div>
+  <div class="footer"><div><img class="logo logo-dark" src="logo/rield-logo-inverse.png" alt="Rield"><img class="logo logo-light" src="logo/rield-logo-couleur.png" alt="Rield"></div><div class="pager">02 / 05</div></div>
+</section>
+<section class="slide dark">
+  <div class="label"><span class="muted">Exemple fictif · hôtel de 40 chambres</span></div>
+  <h2 style="margin-top:40px">Chaque mois<br>a son <em>levier.</em></h2>
+  <div class="tbl">
+    <div class="tr h"><div>Janvier</div><div>2026</div><div>2027</div></div>
+    <div class="tr"><div>Occupation</div><div class="v">45 %</div><div class="v up">50 %</div></div>
+    <div class="tr"><div>Prix moyen</div><div class="v">84 €</div><div class="v">84 €</div></div>
+    <div class="tr"><div>Revenu</div><div class="v">46 872 €</div><div class="v up">+11,1 %</div></div>
+  </div>
+  <div class="tbl" style="margin-top:24px">
+    <div class="tr h"><div>Août</div><div>2026</div><div>2027</div></div>
+    <div class="tr"><div>Occupation</div><div class="v">95 %</div><div class="v">95 %</div></div>
+    <div class="tr"><div>Prix moyen</div><div class="v">150 €</div><div class="v up">156 €</div></div>
+    <div class="tr"><div>Revenu</div><div class="v">176 700 €</div><div class="v up">+4 %</div></div>
+  </div>
+  <p class="note"><b>Janvier progresse par l'occupation, août par le prix.</b> Un +5 % uniforme ne dit rien de ce qu'il faut faire.</p>
+  <div class="footer"><div><img class="logo logo-dark" src="logo/rield-logo-inverse.png" alt="Rield"><img class="logo logo-light" src="logo/rield-logo-couleur.png" alt="Rield"></div><div class="pager">03 / 05</div></div>
+</section>
+<section class="slide light">
+  <div class="label"><span class="muted">Exemple fictif · mars 2027</span></div>
+  <h2 style="margin-top:40px">La capacité<br>d'abord, le <em>prix</em><br>ensuite.</h2>
+  <p class="calc">10 chambres fermées 14 nuits pour travaux : <b>140 nuits en moins</b> avant toute décision tarifaire.</p>
+  <div class="eqs">
+    <div class="eq"><span>1 240 nuits × 60 % × 95 €</span><b>70 680 €</b></div>
+    <div class="eq"><span>1 100 nuits × 60 % × 95 €</span><b>62 700 €</b></div>
+  </div>
+  <div class="res"><div class="big">-7 980 €</div><p>à prévoir<br>dès le budget.</p></div>
+  <div class="src" style="position:absolute;left:88px;bottom:160px">Exemple fictif, revenu hébergement seul.</div>
+  <div class="footer"><div><img class="logo logo-dark" src="logo/rield-logo-inverse.png" alt="Rield"><img class="logo logo-light" src="logo/rield-logo-couleur.png" alt="Rield"></div><div class="pager">04 / 05</div></div>
+</section>
+<section class="slide dark">
+  <div class="label"><span class="rule"></span>Trois réflexes</div>
+  <h2 style="margin-top:40px">Un budget<br>qui se <em>pilote.</em></h2>
+  <div class="list">
+    <div class="it"><div class="num">01</div><p><b>Un objectif par mois</b>Nuits disponibles, occupation et prix moyen, à partir du réalisé de l'année.</p></div>
+    <div class="it"><div class="num">02</div><p><b>Un levier nommé par mois</b>Occupation là où il reste de la demande, prix là où vous êtes déjà pleins.</p></div>
+    <div class="it"><div class="num">03</div><p><b>Un point chaque fin de mois</b>Comparer au budget, séparer capacité, occupation et prix, ajuster les mois suivants.</p></div>
+  </div>
+  <div class="footer"><div><img class="logo logo-dark" src="logo/rield-logo-inverse.png" alt="Rield"><img class="logo logo-light" src="logo/rield-logo-couleur.png" alt="Rield"></div><div class="site">rield-rm.com</div></div>
+</section>
+</body></html>
